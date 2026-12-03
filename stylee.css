@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fceef3;
+    color: #444;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+#profile {
+    background-color: #f8dce7;
+    padding: 20px;
+    border-radius: 10px;
+}
+#profile img {
+    border-radius: 50%;
+    border: 3px solid white;
+}
+h1 {
+    color: #a83f68;
+}
+.section-title {
+    color: #a83f68;
+    text-align: center;
+}
+section {
+    padding: 15px;
+}
+.about p {
+    line-height: 1.7;
+    text-align: justify;
+}
+.education table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.education th, .education td {
+    border: 1px solid #d99ab3;
+    padding: 12px;
+    text-align: center;
+}
+.education th {
+    background-color: #f8dce7;
+}
+.skill-box, .hobby-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+.skill-box div, .hobby-box div {
+    background-color: #fff0f5;
+    padding: 12px;
+    border-radius: 8px;
+    flex: 1;
+}
+h3 {
+    color: #8e4160;
+}
+ul, ol {
+    line-height: 1.8;
+}
+.contact a {
+    color: #a83f68;
+    text-decoration: none;
+}
+#footer {
+    background-color: #f8dce7;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+}
+#footer p {
+    color: #8e4160;
+}
+p {
+    color: gray;
+}
+.about p {
+    color: #444;
+}
+#about p {
+    color: #a83f68;
+}
