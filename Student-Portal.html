@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University Student Portal</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f5f5f5;
+color: #222;
+line-height: 1.6;
+}
+.skip-link {
+position: absolute;
+left: -999px;
+background-color: #d71920;
+color: white;
+padding: 10px;
+}
+.skip-link:focus {
+left: 10px;
+top: 10px;
+}
+header {
+background-color: white;
+padding: 15px 30px;
+display: flex;
+align-items: center;
+gap: 20px;
+border-bottom: 3px solid #d71920;
+}
+.logo-img {
+width: 90px;
+height: 75px;
+object-fit: contain;
+}
+header h1 {
+font-size: 22px;
+margin: 0;
+}
+header p {
+color: #d71920;
+margin: 0;
+}
+nav {
+background-color: #d71920;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
+}
+nav a:hover {
+text-decoration: underline;
+}
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+outline: 3px solid #222;
+outline-offset: 3px;
+}
+.banner {
+background-color: #eeeeee;
+text-align: center;
+padding: 55px 20px;
+border-bottom: 4px solid #d71920;
+}
+.banner h2 {
+color: #d71920;
+font-size: 32px;
+}
+button {
+background-color: #d71920;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 4px;
+cursor: pointer;
+}
+button:hover {
+background-color: #222;
+}
+section {
+background-color: white;
+margin: 20px;
+padding: 25px;
+border-radius: 6px;
+border-left: 4px solid #d71920;
+}
+h2 {
+color: #d71920;
+}
+.courses {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.course-box {
+background-color: #f5f5f5;
+padding: 18px;
+border: 1px solid #ccc;
+border-radius: 5px;
+flex: 1 1 180px;
+text-align: center;
+}
+.course-box h3 {
+color: #d71920;
+}
+label {
+display: block;
+font-weight: bold;
+margin-top: 10px;
+}
+input, select, textarea {
+width: 95%;
+padding: 10px;
+margin: 5px 0 12px;
+border: 1px solid #999;
+border-radius: 4px;
+font-size: 15px;
+}
+fieldset {
+border: 1px solid #ccc;
+padding: 15px;
+margin-bottom: 15px;
+}
+legend {
+color: #d71920;
+font-weight: bold;
+}
+input[type="radio"] {
+width: auto;
+}
+footer {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 20px;
+}
+footer a {
+color: white;
+}
+@media (max-width: 600px) {
+header {
+flex-direction: column;
+text-align: center;
+}
+nav a {
+display: inline-block;
+margin: 8px;
+}
+.banner h2 {
+font-size: 25px;
+}
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
+<header>
+<img src="images.png" alt="Chitkara University Logo" class="logo-img">
+<div>
+<h1>CHITKARA UNIVERSITY</h1>
+<p>Punjab | Rajpura</p>
+<p>Student Portal</p>
+</div>
+</header>
+<nav aria-label="Main Navigation">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#notices">Notices</a>
+<a href="#registration">Register</a>
+<a href="#feedback">Feedback</a>
+<a href="#contact">Contact</a>
+</nav>
+<main id="main-content">
+<section id="home" class="banner" aria-labelledby="welcome-heading">
+<h2 id="welcome-heading">Welcome to Chitkara University</h2>
+<p>Explore Your Potential. Create Your Future.</p>
+<p>Welcome to the Student Portal of Chitkara University, Punjab.</p>
+<a href="#registration"><button type="button">Register Now</button></a>
+</section>
+<section id="about">
+<h2>About Our University</h2>
+<p>Chitkara University, Punjab is an educational institution located on the Chandigarh-Patiala National Highway, Rajpura.</p>
+<p>The university focuses on academic excellence, innovation, research and overall student development.</p>
+<a href="https://www.chitkara.edu.in/"><button type="button">Know More</button></a>
+</section>
+<section id="courses">
+<h2>Courses Offered</h2>
+<p>Explore some academic fields offered at the university.</p>
+<div class="courses">
+<article class="course-box">
+<h3>Engineering</h3>
+<p>Computer Science and Engineering</p>
+</article>
+<article class="course-box">
+<h3>Management</h3>
+<p>Business and Management Studies</p>
+</article>
+<article class="course-box">
+<h3>Pharmacy</h3>
+<p>Pharmaceutical Sciences</p>
+</article>
+<article class="course-box">
+<h3>Health Sciences</h3>
+<p>Health and Medical Sciences</p>
+</article>
+</div>
+</section>
+<section id="notices">
+<h2>Latest Notices</h2>
+<ul>
+<li>Check your examination schedule.</li>
+<li>Students can check academic updates.</li>
+<li>Registration for college events is open.</li>
+<li>Check official university announcements.</li>
+</ul>
+</section>
+<section id="registration">
+<h2>Student Registration Form</h2>
+<p>Enter your details to register as a student.</p>
+<form action="#" method="post">
+<fieldset>
+<legend>Personal Information</legend>
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required>
+<label for="roll">Roll Number:</label>
+<input type="text" id="roll" name="roll" placeholder="Enter your roll number" required>
+<label for="email">Email ID:</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" placeholder="Enter phone number">
+<label for="course">Select Course:</label>
+<select id="course" name="course" required>
+<option value="">Select Course</option>
+<option>Engineering</option>
+<option>Management</option>
+<option>Pharmacy</option>
+<option>Health Sciences</option>
+</select>
+<fieldset>
+<legend>Gender</legend>
+<input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+</fieldset>
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</fieldset>
+</form>
+</section>
+<section id="feedback">
+<h2>Student Feedback</h2>
+<p>We value your suggestions and feedback.</p>
+<form action="#" method="post">
+<label for="student-name">Your Name:</label>
+<input type="text" id="student-name" name="student-name" placeholder="Enter your name">
+<label for="message">Your Feedback:</label>
+<textarea id="message" name="message" rows="5" placeholder="Write your feedback here"></textarea>
+<button type="submit">Submit Feedback</button>
+</form>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<address>
+<p><strong>University:</strong> Chitkara University, Punjab</p>
+<p><strong>Location:</strong> Chandigarh-Patiala National Highway, Rajpura, Punjab - 140401</p>
+<p><strong>Website:</strong> <a href="https://www.chitkara.edu.in/">www.chitkara.edu.in</a></p>
+</address>
+</section>
+</main>
+<footer>
+<h2>CHITKARA UNIVERSITY</h2>
+<p>Explore Your Potential</p>
+<p>© 2026 Chitkara University Student Portal</p>
+<p>All Rights Reserved.</p>
+</footer>
+</body>
+</html>
