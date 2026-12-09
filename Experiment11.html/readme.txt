@@ -1,0 +1,1 @@
+This practical involves creating and styling a webpage using inline, internal, and external CSS. It demonstrates the use of selectors, colors, units, typography, and basic text styling to improve the appearance of a webpage.
